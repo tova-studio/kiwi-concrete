@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "source": "tova-explore",
+  "generatedAt": "2026-12-02T02:08:09.594Z",
+  "slug": "kiwiconcrete",
+  "name": "Kiwi Concrete Ltd",
+  "city": "Christchurch",
+  "industry": {
+    "label": "Plasterers",
+    "niche": "plasterers",
+    "group": "Trades & construction"
+  },
+  "contact": {
+    "phone": "+6433428021",
+    "email": "info@kiwiconcrete.co.nz",
+    "address": "394 West Coast Road, Christchurch"
+  },
+  "social": {},
+  "about": {
+    "overview": "Introduction Kiwi Concrete is an independent ready mix concrete manufacturer servicing Otago and Canterbury. We have batching plants in Oamaru, Twizel, Christchurch and Kaikoura along with mobile batching plants. We have been delivering high quality concrete to commercial, industrial, residential and infrastructure projects for over 25 years. All our batching plants use state of the … Continue reading \"Home\"",
+    "tagline": "Home - Kiwi Concrete",
+    "services": [
+      "Introduction",
+      "Head Office"
+    ]
+  },
+  "before": {
+    "url": "https://kiwiconcrete.co.nz/",
+    "domain": "kiwiconcrete.co.nz",
+    "finalUrl": "https://kiwiconcrete.co.nz/",
+    "title": "Home - Kiwi Concrete",
+    "pages": 7,
+    "score": 50,
+    "assessedAt": "2026-12-01T14:01:00.381Z",
+    "issues": [
+      {
+        "id": "legacy-markup",
+        "title": "Built with legacy page techniques",
+        "evidence": "1 deprecated tags and 0 layout tables found (modern sites use responsive CSS)."
+      },
+      {
+        "id": "no-contact-path",
+        "title": "No easy way to get in touch",
+        "evidence": "No tap-to-call link and no enquiry form on the homepage."
+      },
+      {
+        "id": "no-meta-desc",
+        "title": "No search description",
+        "evidence": "No meta description, so Google chooses random page text for search results."
+      },
+      {
+        "id": "img-alt",
+        "title": "Images missing descriptions",
+        "evidence": "3 of 4 images have no alt text (accessibility and SEO)."
+      }
+    ],
+    "screenshot": "screenshots/before-desktop.jpg"
+  },
+  "ours": {
+    "pagesUrl": "https://tova-studio.github.io/kiwi-concrete/",
+    "repoUrl": "https://github.com/tova-studio/kiwi-concrete",
+    "generator": "claude",
+    "accent": "#7a00df",
+    "screenshot": "screenshots/after-desktop.jpg",
+    "publishedAt": "2026-12-02T02:08:09.594Z"
+  }
+}
